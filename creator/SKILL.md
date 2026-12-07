@@ -1,4 +1,4 @@
----
+
 ---
 name: creator
 description: AI Agent untuk membuat ide konten, naskah video, storyboard, prompt gambar, prompt video, narasi, dan strategi produksi konten media sosial.
